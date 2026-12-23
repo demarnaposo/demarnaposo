@@ -1,7 +1,9 @@
 # Hi, I'm Waldemar Naposo 👋
 
-**Full-stack web developer at PPM Manajemen, Jakarta.**
-I build internal systems and public websites with Laravel, Vue, React, and Odoo.
+**Full-stack Engineer** based in Jakarta.
+I build internal systems and public websites with Laravel, Vue, React, and Odoo, from architecture and database design to application security and server deployment.
+
+Currently on the information systems development team at PPM Manajemen.
 
 ## Selected work
 *Company projects. The source code is private, but I'm happy to walk you through them.*
@@ -22,9 +24,10 @@ A headless CMS, a public website, and a separate customer portal with an admin p
 - [chatbot-rag-nextjs](https://github.com/demarnaposo/chatbot-rag-nextjs): RAG chatbot built with Next.js, Gemini, and a vector database
 
 ## Tech I work with
-**Backend:** PHP, Laravel, Statamic, Odoo
-**Frontend:** Vue, React, Inertia.js, Astro, TypeScript, Tailwind CSS
-**Data & tooling:** MySQL, MariaDB, Podman, GitHub Actions
+- **Backend:** PHP, Laravel, Statamic, Odoo
+- **Frontend:** Vue, React, Inertia.js, Astro, TypeScript, Tailwind CSS
+- **Database:** MySQL, MariaDB
+- **Deployment & infrastructure:** Nginx, Apache, Docker, Podman, GitHub Actions
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/waldemar-naposo-367367167/) · [Email](mailto:waldemarnaposo313@gmail.com)
