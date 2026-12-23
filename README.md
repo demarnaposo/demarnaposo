@@ -28,5 +28,3 @@ A headless CMS, a public website, and a separate customer portal with an admin p
 
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/waldemar-naposo-367367167/) · [Email](mailto:waldemarnaposo313@gmail.com)
-
-🇮🇩 Terbuka untuk diskusi kerja sama dan proyek freelance.
